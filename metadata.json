@@ -1,0 +1,6 @@
+{
+  "name": "CrudKit — MVP Operations Workbench",
+  "description": "An interactive Create, Read, Update, and Delete (CRUD) workbench for building, testing, and managing MVP data collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
